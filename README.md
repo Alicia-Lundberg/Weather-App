@@ -28,7 +28,7 @@ Lägg in din API-nyckel i projektets konfigurationsfil eller miljövariabler.
 
 5. flutter run
 
---
+---
 **Användning**
 Appen begär platsåtkomst för att exakt kunna visa aktuell temperatur.
 Visar realtidsdata med snabb uppdatering och smidig användarupplevelse.
@@ -40,6 +40,6 @@ OpenWeatherMap API v2.5
 Geolocator 
 
 
---
+---
 **Utveckling och underhåll**
 Projektet är ursprungligen utvecklat 2023 och underhålls inte längre vilket innebär att vissa beroenden kan ha blivit föråldrade, vilket kan göra att koden inte går att bygga eller köra utan justeringar. Användare bör vara medvetna om att projektet kan kräva uppdateringar för att fungera i moderna miljöer.
